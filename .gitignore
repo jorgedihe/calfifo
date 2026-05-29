@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+.env
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Build artifacts (la .app y el iconset se regeneran con los scripts)
+build/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+
+# Datos privados — nunca subir CSVs reales de Kraken
+*.csv
+*.zip
+!sample_data/*.csv
